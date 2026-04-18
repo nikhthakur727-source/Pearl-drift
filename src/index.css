@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  
+  --color-pearl-primary: #FDFDFD;
+  --color-pearl-accent: #A8A8A8;
+  --color-pearl-text: #1A1A1A;
+  --background-pearl-soft: linear-gradient(135deg, #F8F9FA 0%, #E9ECEF 100%);
+  --shadow-pearl: 0 10px 30px rgba(0,0,0,0.05);
+
+  /* Mapping old vars to new for compatibility or just replacing them */
+  --color-pearl-background: #FDFDFD;
+  --color-pearl-warm: #F8F9FA;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-pearl-primary);
+    color: var(--color-pearl-text);
+    font-family: var(--font-sans);
+  }
+}
+
+.hero-visual-card {
+  background: var(--background-pearl-soft);
+  border-radius: 20px;
+  box-shadow: var(--shadow-pearl);
+}
+
+.visual-sphere {
+  background: radial-gradient(circle at 30% 30%, #FFFFFF, #DEDEDE);
+  box-shadow: 20px 20px 60px rgba(0,0,0,0.08), inset -5px -5px 15px rgba(255,255,255,1);
+}
+
+.dot-pattern {
+  display: grid;
+  grid-template-columns: repeat(4, 8px);
+  gap: 8px;
+}
+
+.dot {
+  width: 4px;
+  height: 4px;
+  background: #CCC;
+  border-radius: 50%;
+}
